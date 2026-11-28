@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ikanchan.com/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image><image:loc>https://ikanchan.com/static/images/ikanchan-cover.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ikanchan.com/static/images/kudaketa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ikanchan.com/static/images/kuiper-war.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ikanchan.com/static/images/official-selection-africa-ai-creativity-week-2026.png</image:loc></image:image>
+  </url>
+</urlset>
