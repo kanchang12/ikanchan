@@ -9,6 +9,11 @@ def index():
     return render_template("index.html")
 
 
+@app.route("/privacysof")
+def privacysof():
+    return render_template("privacysof.html")
+
+
 @app.route("/app-ads.txt")
 def appads():
     return render_template("app-ads.txt")
