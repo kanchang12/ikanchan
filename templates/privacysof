@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Privacy Policy - Steel of Fire</title>
+<style>
+  body { margin: 0; background: #fbf8f1; color: #29211a; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 56px; }
+  h1 { color: #b82b14; margin: 0 0 4px; font-size: 28px; line-height: 1.25; }
+  h2 { margin: 32px 0 8px; font-size: 19px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  .date { color: #6b5d4d; margin-bottom: 24px; }
+  a { color: #8f2110; word-break: break-word; }
+</style>
+</head>
+<body>
+<main>
+<h1>Steel of Fire - Privacy Policy</h1>
+<p class="date">Effective date: 28 November 2026</p>
+
+<p>This policy covers the Android app <strong>Steel of Fire</strong> (package <code>com.mitgh.steeloffire</code>), published by <strong>Mitgh</strong> ("we", "us"). Contact: <a href="mailto:webtestkan@gmail.com">webtestkan@gmail.com</a>.</p>
+
+<h2>What the game itself collects</h2>
+<p>The game has no accounts and no sign-in. We do not ask for your name, email address, phone number, contacts, photos or precise location, and we do not run a server that receives data about you.</p>
+<p>Your game progress (chapter, checkpoint, score, saved position and sound setting) is stored only on your device.</p>
+
+<h2>Advertising</h2>
+<p>The game shows full-screen advertisements using <strong>Google AdMob</strong> (Google Mobile Ads SDK). To serve and measure ads and to prevent fraud, Google's software automatically collects and shares:</p>
+<ul>
+  <li>IP address, which may be used to estimate your general location</li>
+  <li>how you interact with the app and the ads, such as app launches, taps and video views</li>
+  <li>diagnostic information, such as performance and crash-related data</li>
+  <li>device identifiers, such as the Android advertising ID and app set ID</li>
+</ul>
+<p>Google handles this data under its own policies:</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+</ul>
+
+<h2>Your choices</h2>
+<ul>
+  <li>Where the law requires it (for example in the UK and the European Economic Area), you are asked for your consent choices about ads. Where an <strong>AD PRIVACY</strong> button appears on the game's title screen, you can use it to change those choices.</li>
+  <li>You can reset or delete your advertising ID, or limit ad personalisation, in your Android settings (look for "Ads" under Privacy or Google).</li>
+  <li>You can delete your saved progress by clearing the app's storage in Android settings or by uninstalling the app.</li>
+</ul>
+
+<h2>Legal basis (UK and EEA)</h2>
+<p>Where data protection law applies, personalised advertising relies on your consent. Showing limited advertising, keeping the app working and preventing fraud rely on legitimate interests. You may ask to access, correct or delete personal data, object to its use, or withdraw consent. For data held by Google, use the tools in the Google links above. You may also complain to your data protection authority; in the UK this is the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
+
+<h2>Sharing, storage and security</h2>
+<p>We do not sell your personal data. Advertising data is processed by Google, which may process it outside your country. The Google Mobile Ads SDK encrypts the data it collects in transit. Google decides how long it keeps that data, as described in its privacy policy. If you email us, we use your message and address only to reply.</p>
+
+<h2>Children</h2>
+<p>Steel of Fire is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child has provided personal data, contact us.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:webtestkan@gmail.com">webtestkan@gmail.com</a></p>
+</main>
+</body>
+</html>
