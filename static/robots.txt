@@ -4,7 +4,8 @@ Allow: /
 # AI crawlers and answer engines are welcome
 User-agent: GPTBot
 Allow: /
-
+User-agent: Google-adstxt
+Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
