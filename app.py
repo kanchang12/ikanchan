@@ -14,7 +14,7 @@ def privacysof():
     return render_template("privacysof.html")
 
 @app.route("/privacyle")
-def privacysof():
+def privacyle():
     return render_template("privacyle.html")
 
 
