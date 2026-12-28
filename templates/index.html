@@ -106,7 +106,7 @@
    "@id": "https://ikanchan.com/#top-fly",
    "name": "Top Fly",
    "url": "https://playgama.com/game/top-fly",
-   "image": "https://top-fly-close-call.lovable.app/__l5e/assets-v1/fe09513f-e038-4d6f-bf6a-c4b72500012d/top-fly-cover.jpg",
+   "image": "https://ikanchan.com/static/images/top-fly.jpg",
    "genre": [
     "Action",
     "Flight combat"
@@ -116,6 +116,100 @@
     "Web browser"
    ],
    "description": "A jet combat game: launch from a carrier, fight enemy jets and land back on deck.",
+   "author": {
+    "@id": "https://ikanchan.com/#person"
+   },
+   "sameAs": [
+    "https://play.google.com/store/apps/details?id=com.mitgh.topfly"
+   ]
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://ikanchan.com/#bargain-of-vorath",
+   "name": "Bargain of Vorath",
+   "url": "https://play.google.com/store/apps/details?id=com.mitgh.bov",
+   "image": "https://ikanchan.com/static/images/bargain-of-vorath.jpg",
+   "genre": "Action",
+   "gamePlatform": "Android",
+   "description": "Soldiers burn Patrick’s village. In a cave he makes a deal with Vorath: power for revenge, and it takes a little of him every time. Sword fights, dark magic and boss battles.",
+   "author": {
+    "@id": "https://ikanchan.com/#person"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://ikanchan.com/#last-inca-runner",
+   "name": "The Last Inca Runner",
+   "url": "https://play.google.com/store/apps/details?id=com.Mitgh.TheLastIncaRunner",
+   "image": "https://ikanchan.com/static/images/last-inca-runner.jpg",
+   "genre": "Action",
+   "gamePlatform": "Android",
+   "description": "Two brothers are at war for the Inca Empire and you carry the messages. Sneak, fight, solve a maze and lead soldiers as you rise from Runner to Commander.",
+   "author": {
+    "@id": "https://ikanchan.com/#person"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://ikanchan.com/#lane-end",
+   "name": "Lane End",
+   "url": "https://play.google.com/store/apps/details?id=com.mitgh.laneend",
+   "image": "https://ikanchan.com/static/images/lane-end.jpg",
+   "genre": "Arcade",
+   "gamePlatform": "Android",
+   "description": "A first-person motorbike chase. Change lanes, shoot what blocks the road and stay ahead of what is behind you, through Kolkata, the Amalfi Coast, Texas, Japan and Leeds.",
+   "author": {
+    "@id": "https://ikanchan.com/#person"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://ikanchan.com/#steel-of-fire",
+   "name": "Steel of Fire",
+   "url": "https://play.google.com/store/apps/details?id=com.mitgh.steeloffire",
+   "image": "https://ikanchan.com/static/images/steel-of-fire.jpg",
+   "genre": "Action",
+   "gamePlatform": "Android",
+   "description": "A Second World War tank battle in seven chapters. Clear a ruined city, cover your infantry and find a way through open country and jungle, with only so many shells.",
+   "author": {
+    "@id": "https://ikanchan.com/#person"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://ikanchan.com/#wooden-plague",
+   "name": "The Wooden Plague",
+   "url": "https://play.google.com/store/apps/details?id=com.branchlore.woodenplague",
+   "image": "https://ikanchan.com/static/images/wooden-plague-1.jpg",
+   "genre": "Puzzle",
+   "gamePlatform": "Android",
+   "description": "A plague is turning Kolkata into wood. Join drops of the same colour to push it back, over 30 levels in six places.",
+   "author": {
+    "@id": "https://ikanchan.com/#person"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://ikanchan.com/#last-delivery",
+   "name": "Last Delivery",
+   "url": "https://play.google.com/store/apps/details?id=com.branchloregames.lastdelivery",
+   "image": "https://ikanchan.com/static/images/last-delivery-1.jpg",
+   "genre": "Puzzle",
+   "gamePlatform": "Android",
+   "description": "Draw the van’s route, pick up the parcels in order and beat every deadline. 100 levels in 10 cities, and it works offline.",
+   "author": {
+    "@id": "https://ikanchan.com/#person"
+   }
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://ikanchan.com/#draw-like-gogh",
+   "name": "Draw Like Gogh",
+   "url": "https://play.google.com/store/apps/details?id=com.branchloregames.drawlikegogh",
+   "image": "https://ikanchan.com/static/images/draw-like-gogh-1.jpg",
+   "genre": "Puzzle",
+   "gamePlatform": "Android",
+   "description": "Paint with your finger, no drawing skill needed. Start with The Starry Night, then 50 pictures in five chapters, with no timer and no way to fail.",
    "author": {
     "@id": "https://ikanchan.com/#person"
    }
@@ -251,7 +345,7 @@ h1,h2,h3{font-weight:800;line-height:.95}
 
 header{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding-top:22px;padding-bottom:18px;border-bottom:3px solid var(--black)}
 .brand{font-size:28px;font-weight:800;text-decoration:none}
-nav{display:flex;gap:30px;font-weight:650;font-size:20px}
+nav{display:flex;gap:4px 26px;flex-wrap:wrap;font-weight:650;font-size:20px}
 nav a{text-decoration:none;padding:4px 0}
 nav a:hover{text-decoration:underline}
 
@@ -303,6 +397,16 @@ dd:last-child{margin-bottom:0}
 .credit{font-weight:750}
 .pair .btns{margin-top:auto}
 
+.shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:72px 32px;margin-top:96px}
+.shelf .game{grid-column:span 3;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.shelf .small{grid-column:span 2}
+.shelf .game h3{font-size:clamp(36px,3.6vw,52px)}
+.shelf .btns{margin-top:auto;padding-top:6px}
+.shot{width:100%;aspect-ratio:20/9;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover}
+.pair-shot{aspect-ratio:1/1;background:var(--yellow);display:flex;justify-content:center;align-items:center;gap:5%}
+.pair-shot img{width:auto;height:84%;max-width:44%;border:4px solid var(--black)}
+.with{font-size:clamp(40px,4.6vw,66px);font-stretch:78%;border-top:3px solid var(--black);margin-top:96px;padding-top:28px;margin-bottom:32px}
 .rule{border-top:3px solid var(--black)}
 .open{font-weight:750;font-size:clamp(20px,1.8vw,24px);line-height:1.35;margin-top:18px;max-width:26em}
 .top .btns{margin-top:24px}
@@ -381,9 +485,11 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin
   .three{grid-template-columns:1fr 1fr}
   .pair{margin-top:72px}
   .stage{height:auto;aspect-ratio:16/10}
+  .shelf .game,.shelf .small{grid-column:1/-1}
+  .shelf{gap:60px 24px;margin-top:72px}
 }
 @media (max-width:600px){
-  nav{gap:4px 20px;font-size:18px;flex-wrap:wrap}
+  nav{gap:4px 20px;font-size:18px}
   .three{grid-template-columns:1fr}
   section{padding-block:62px}
   .selected{box-shadow:8px 10px 0 var(--black)}
@@ -401,6 +507,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin
     <nav aria-label="Main">
       <a href="#ai">AI work</a>
       <a href="#games">Games</a>
+      <a href="/gameplay">Gameplay</a>
       <a href="#video">AI video</a>
       <a href="#about">About</a>
       <a href="#blog">Blog</a>
@@ -481,13 +588,13 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin
   <div class="in">
     <div class="head">
       <h2 id="games-h">Games</h2>
-      <p>My own game, and games I have worked on with Hasan Shahid.</p>
+      <p>Eight games of my own on Google Play, and three I have worked on with Hasan Shahid.</p>
     </div>
 
     <article class="game lead-game" id="top-fly">
       <div class="cover">
         <span class="poster" aria-hidden="true">Top Fly</span>
-        <img src="https://top-fly-close-call.lovable.app/__l5e/assets-v1/fe09513f-e038-4d6f-bf6a-c4b72500012d/top-fly-cover.jpg" width="1344" height="768" loading="lazy" alt="Top Fly cover art">
+        <img src="static/images/top-fly.jpg" width="1258" height="708" loading="lazy" alt="Top Fly cover art">
       </div>
       <div class="text">
         <div>
@@ -496,7 +603,9 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin
         <div>
           <p>A jet combat game with 32 levels. Launch from the carrier, hunt enemy jets, dodge their missiles and land back on deck.</p>
           <div class="btns">
-            <a class="btn" href="https://playgama.com/game/top-fly" target="_blank" rel="noopener">Play in browser</a>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.mitgh.topfly" target="_blank" rel="noopener">Google Play</a>
+            <a class="btn line" href="https://playgama.com/game/top-fly" target="_blank" rel="noopener">Play in browser</a>
+            <a class="btn line" href="https://youtu.be/rq1wq6aT0n0" target="_blank" rel="noopener">Watch</a>
           </div>
         </div>
         <dl>
@@ -506,6 +615,54 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin
         </dl>
       </div>
     </article>
+
+    <div class="shelf">
+      <article class="game" id="bargain-of-vorath">
+        <div class="shot"><img src="static/images/bargain-of-vorath.jpg" width="1280" height="521" loading="lazy" alt="A boy and an armoured soldier on a forest path that leads to a glowing cave"></div>
+        <h3>Bargain of Vorath</h3>
+        <p>Soldiers burn Patrick’s village. In a cave he makes a deal with Vorath: power for revenge, and it takes a little of him every time. Sword fights, dark magic and boss battles.</p>
+        <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mitgh.bov" target="_blank" rel="noopener">Google Play</a><a class="btn line" href="https://youtu.be/Y1vZyH0YRVo" target="_blank" rel="noopener">Watch</a></div>
+      </article>
+      <article class="game" id="last-inca-runner">
+        <div class="shot"><img src="static/images/last-inca-runner.jpg" width="1280" height="572" loading="lazy" alt="Inca soldiers in red and blue fighting in a field below the mountains"></div>
+        <h3>The Last Inca Runner</h3>
+        <p>Two brothers are at war for the Inca Empire and you carry the messages. Sneak, fight, solve a maze and lead soldiers as you rise from Runner to Commander.</p>
+        <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.Mitgh.TheLastIncaRunner" target="_blank" rel="noopener">Google Play</a><a class="btn line" href="https://youtu.be/B2ZAmEdLlK4" target="_blank" rel="noopener">Watch</a></div>
+      </article>
+      <article class="game" id="lane-end">
+        <div class="shot"><img src="static/images/lane-end.jpg" width="1280" height="576" loading="lazy" alt="First-person view over motorbike handlebars on a street at sunset"></div>
+        <h3>Lane End</h3>
+        <p>A first-person motorbike chase. Change lanes, shoot what blocks the road and stay ahead of what is behind you, through Kolkata, the Amalfi Coast, Texas, Japan and Leeds.</p>
+        <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mitgh.laneend" target="_blank" rel="noopener">Google Play</a><a class="btn line" href="https://youtu.be/fzDE15b3DLg" target="_blank" rel="noopener">Watch</a></div>
+      </article>
+      <article class="game" id="steel-of-fire">
+        <div class="shot"><img src="static/images/steel-of-fire.jpg" width="1280" height="572" loading="lazy" alt="A tank in a ruined city with smoke, wrecks and an enemy tank ahead"></div>
+        <h3>Steel of Fire</h3>
+        <p>A Second World War tank battle in seven chapters. Clear a ruined city, cover your infantry and find a way through open country and jungle, with only so many shells.</p>
+        <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.mitgh.steeloffire" target="_blank" rel="noopener">Google Play</a><a class="btn line" href="https://youtu.be/hhX2Oi5g8Us" target="_blank" rel="noopener">Watch</a></div>
+      </article>
+      <article class="game small" id="wooden-plague">
+        <div class="shot pair-shot" role="img" aria-label="The Wooden Plague title screen and its map of Kolkata"><img src="static/images/wooden-plague-1.jpg" alt="" loading="lazy"><img src="static/images/wooden-plague-2.jpg" alt="" loading="lazy"></div>
+        <h3>The Wooden Plague</h3>
+        <p>A plague is turning Kolkata into wood. Join drops of the same colour to push it back, over 30 levels in six places.</p>
+        <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.branchlore.woodenplague" target="_blank" rel="noopener">Google Play</a><a class="btn line" href="https://youtu.be/Ny9Nmq80IHo" target="_blank" rel="noopener">Watch</a></div>
+      </article>
+      <article class="game small" id="last-delivery">
+        <div class="shot pair-shot" role="img" aria-label="Two Last Delivery levels with a route drawn through the streets of Old Town"><img src="static/images/last-delivery-1.jpg" alt="" loading="lazy"><img src="static/images/last-delivery-2.jpg" alt="" loading="lazy"></div>
+        <h3>Last Delivery</h3>
+        <p>Draw the van’s route, pick up the parcels in order and beat every deadline. 100 levels in 10 cities, and it works offline.</p>
+        <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.branchloregames.lastdelivery" target="_blank" rel="noopener">Google Play</a><a class="btn line" href="https://youtu.be/u7JC9dai7Wc" target="_blank" rel="noopener">Watch</a></div>
+      </article>
+      <article class="game small" id="draw-like-gogh">
+        <div class="shot pair-shot" role="img" aria-label="A finished ocean painting and brush strokes in progress in Draw Like Gogh"><img src="static/images/draw-like-gogh-1.jpg" alt="" loading="lazy"><img src="static/images/draw-like-gogh-2.jpg" alt="" loading="lazy"></div>
+        <h3>Draw Like Gogh</h3>
+        <p>Paint with your finger, no drawing skill needed. Start with The Starry Night, then 50 pictures in five chapters, with no timer and no way to fail.</p>
+        <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.branchloregames.drawlikegogh" target="_blank" rel="noopener">Google Play</a><a class="btn line" href="https://youtu.be/uZTI_-2Y4EM" target="_blank" rel="noopener">Watch</a></div>
+      </article>
+    </div>
+    <p class="more"><a class="btn line" href="/gameplay">All gameplay videos</a></p>
+
+    <h3 class="with">With Hasan Shahid</h3>
 
     <article class="game lead-game" id="kudaketa">
       <img class="art" src="static/images/kudaketa.jpg" width="1280" height="720" loading="lazy" alt="Kudaketa key art: a samurai drawing his sword above a burning village">
