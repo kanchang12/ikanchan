@@ -13,6 +13,12 @@ def index():
 def privacysof():
     return render_template("privacysof.html")
 
+
+@app.route("/gameplay")
+def gameplay():
+    return render_template("gameplay.html")
+
+
 @app.route("/privacygogh")
 def privacygogh():
     return render_template("privacygogh.html")
