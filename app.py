@@ -8,6 +8,9 @@ app = Flask(__name__)
 def index():
     return render_template("index.html")
 
+@app.route("/privacyten")
+def privacyten():
+    return render_template("privacyten.html")
 
 @app.route("/privacysof")
 def privacysof():
