@@ -12,6 +12,10 @@ def index():
 def privacyten():
     return render_template("privacyten.html")
 
+@app.route("/privacycricket")
+def privacycricket():
+    return render_template("privacycricket.html")
+
 @app.route("/privacysof")
 def privacysof():
     return render_template("privacysof.html")
