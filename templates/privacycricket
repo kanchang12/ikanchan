@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cricket Timeout: Privacy Policy and Account Deletion</title>
+<meta name="description" content="What the Android game Cricket Timeout collects, why, who receives it, and how to delete your account.">
+<style>
+  :root { color-scheme: light; --ink: #14141a; --gold: #ffd23c; --red: #e6332a; --grass: #1f8a4c; --page: #fffbea; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  header { background: var(--gold); border-bottom: 5px solid var(--ink); padding: 34px 20px 30px; }
+  header > div, main, footer { max-width: 780px; margin: 0 auto; }
+  h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.1; margin: 0 0 8px; letter-spacing: -.5px; }
+  header p { margin: 0; }
+  main { padding: 26px 20px 10px; }
+  h2 { font-size: 24px; line-height: 1.25; margin: 40px 0 10px; }
+  h3 { font-size: 18px; margin: 22px 0 4px; }
+  p, ul, ol { margin: 0 0 14px; }
+  li { margin-bottom: 6px; }
+  a { color: #0b4fc4; }
+  .box { background: #fff; border: 4px solid var(--ink); box-shadow: 7px 7px 0 var(--ink); padding: 18px 22px 8px; margin: 0 7px 30px 0; }
+  .box h2 { margin-top: 0; }
+  .delete { border-color: var(--red); box-shadow: 7px 7px 0 var(--red); margin-top: 40px; }
+  .button { display: inline-block; background: var(--red); color: #fff; font-weight: 700; text-decoration: none; padding: 11px 20px; border: 3px solid var(--ink); }
+  .scroll { overflow-x: auto; margin-bottom: 16px; }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; background: #fff; }
+  th, td { border: 2px solid var(--ink); padding: 9px 12px; text-align: left; vertical-align: top; }
+  th { background: var(--gold); }
+  footer { padding: 20px 20px 50px; font-size: 15px; }
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Cricket Timeout</h1>
+  <p><strong>Privacy Policy and Account Deletion</strong></p>
+  <p>Last updated: 31 December 2026</p>
+</div></header>
+
+<main>
+  <div class="box">
+    <h2>The short version</h2>
+    <ul>
+      <li>You can play without an account. Logging in with Google is only needed to put your name on the leaderboard.</li>
+      <li>The name you choose and your scores on the leaderboard can be seen by everybody. Your email address is never shown to other players.</li>
+      <li>The game shows ads. Our ad provider, Unity, collects data such as your device's advertising ID.</li>
+      <li>We do not sell your name, email address or scores.</li>
+      <li>You can <a href="#delete">delete your account</a> in the game or by email.</li>
+    </ul>
+  </div>
+
+  <h2>Who we are</h2>
+  <p>Cricket Timeout is an Android game published by <strong>Mitgh</strong> ("we", "us"). We are responsible for the personal data described on this page. Contact: <a href="mailto:webtestkan@gmail.com">webtestkan@gmail.com</a>.</p>
+
+  <h2>What we collect and why</h2>
+
+  <h3>If you play without logging in</h3>
+  <p>Your team, coins, settings and records are saved on your phone. We do not receive them, except for what online play needs, described below.</p>
+
+  <h3>If you log in with Google</h3>
+  <p>Google confirms who you are. We then receive and store your Google account name, email address, profile picture link and an account number. We use these to keep you logged in and to make sure only you can change your own scores. The game never sees your Google password.</p>
+
+  <h3>The leaderboard</h3>
+  <p>If you are logged in, we store and publish your chosen player name, your scores and wins, and whether a score was made against the computer. You can use a made-up name.</p>
+
+  <h3>Online matches</h3>
+  <p>To connect two phones we send your player name, your team and each ball of the match through our online database. The other player sees your player name. Match data is normally removed when the match ends. Anyone who has the room code can reach the match data while it exists.</p>
+
+  <h3>Tournaments</h3>
+  <p>If you join a tournament we store your player name, your team, the results and a random number that identifies your copy of the game. This is not linked to your email address. Anyone who has the tournament code can see it.</p>
+
+  <h3>Purchases</h3>
+  <p>Purchases are handled by Google Play. We receive confirmation that an item was bought. We never receive your card or bank details.</p>
+
+  <h3>Ads</h3>
+  <p>Ads are provided through Unity LevelPlay and Unity Ads. They collect data directly from your device, including your advertising ID and other device identifiers, your approximate location, how you interact with ads, and technical information about your device and the app. They use it to show and measure ads, for analytics, and to prevent fraud. Read <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy for players</a>.</p>
+  <p>You can reset or delete your advertising ID in your phone's settings, usually under Privacy, then Ads.</p>
+
+  <h3>Connection data</h3>
+  <p>As with any online service, the companies that run our servers and ads receive your IP address when the game connects to them.</p>
+
+  <p>The game does not ask for access to your camera, microphone, contacts, photos or precise location.</p>
+
+  <h2>Who receives your data</h2>
+  <div class="scroll"><table>
+    <tr><th>Who</th><th>What for</th></tr>
+    <tr><td>Google (Google Sign-In and Firebase)</td><td>Login, leaderboard, online matches and tournaments. <a href="https://policies.google.com/privacy">Google's privacy policy</a></td></tr>
+    <tr><td>Google Play</td><td>Installing the game and purchases</td></tr>
+    <tr><td>Unity (LevelPlay and Unity Ads) and its advertising partners</td><td>Showing and measuring ads, and preventing fraud</td></tr>
+    <tr><td>Other players</td><td>Your player name, scores and match play, as described above</td></tr>
+  </table></div>
+  <p>We may also share data if the law requires it.</p>
+  <p>Our game database is in Singapore. Google and Unity may also process data in other countries, under the safeguards described in their own policies.</p>
+
+  <h2>How long we keep it</h2>
+  <ul>
+    <li><strong>Account and leaderboard data:</strong> until you delete your account or ask us to remove it.</li>
+    <li><strong>Online match data:</strong> normally removed when the match ends.</li>
+    <li><strong>Tournament data:</strong> kept until we remove old tournaments or you ask us to remove your entry.</li>
+    <li><strong>Data on your phone:</strong> until you clear the game's data or uninstall it.</li>
+  </ul>
+
+  <section id="delete" class="box delete">
+    <h2>Delete your Cricket Timeout account</h2>
+    <h3>In the game</h3>
+    <ol>
+      <li>Open Cricket Timeout and go to <strong>Settings</strong>.</li>
+      <li>On <strong>Delete my account</strong>, press <strong>Delete</strong>.</li>
+      <li>Press <strong>Delete</strong> again to confirm.</li>
+    </ol>
+    <h3>Without the game</h3>
+    <p>Email us from the Google address you log in with. We will delete your account within 30 days.</p>
+    <p><a class="button" href="mailto:webtestkan@gmail.com?subject=Delete%20my%20Cricket%20Timeout%20account&amp;body=Please%20delete%20my%20Cricket%20Timeout%20account%20and%20its%20scores.%0A%0AMy%20player%20name%20in%20the%20game%3A%20">Ask us to delete my account</a></p>
+    <p>If the button does not work, write to <strong>webtestkan@gmail.com</strong> with the subject "Delete my Cricket Timeout account".</p>
+    <h3>What is deleted</h3>
+    <p>Your login record (Google name, email address, picture link and account number) and your leaderboard names and scores.</p>
+    <h3>What is not deleted automatically</h3>
+    <ul>
+      <li>Coins, team and records saved on your phone. Uninstall the game or clear its data to remove them.</li>
+      <li>Your player name in tournaments you joined. Email us the tournament code and we will remove it.</li>
+      <li>Older scores, if you logged out or changed phone since making them. If you still see one after deleting your account, email us and we will remove it.</li>
+      <li>Purchase records held by Google Play and ad data held by Unity, which follow their own policies.</li>
+    </ul>
+    <p>You can also ask us to delete only some of your data and keep your account.</p>
+  </section>
+
+  <h2>Your rights</h2>
+  <p>Depending on where you live, you may have the right to see your data, correct it, delete it, receive a copy of it, or object to how it is used. Email us and we will answer within one month. You can also complain to your local data protection authority. In the UK this is the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
+  <p>Where UK or EU law applies, we use account, leaderboard and online play data to provide the features you ask for, and connection data for our legitimate interest in keeping the game working and secure.</p>
+
+  <h2>Children</h2>
+  <p>Cricket Timeout is not directed at children under 13, and we do not knowingly collect their personal data. If you believe a child has given us data, email us and we will delete it.</p>
+
+  <h2>Security</h2>
+  <p>Data is encrypted while it travels between the game and our servers. Each account can change only its own leaderboard scores. No online service can promise perfect security.</p>
+
+  <h2>Changes</h2>
+  <p>If we change this policy, we will update this page and the date at the top.</p>
+</main>
+
+<footer>Cricket Timeout, published by Mitgh. <a href="mailto:webtestkan@gmail.com">webtestkan@gmail.com</a></footer>
+</body>
+</html>
